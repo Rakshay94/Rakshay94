@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Animated Wave Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,45:0F2A4A,100:1E3A8A&height=210&section=header&text=RAKSHAY%20SINGH&fontSize=46&fontColor=38BDF8&fontAlignY=38&desc=Data%20Analyst%20%7C%20GenAI%20%26%20Agentic%20AI%20%7C%20RAG%20%7C%20ETL%20%26%20SQL%20Systems&descAlignY=62&descSize=17&descColor=E2E8F0&animation=fadeIn" alt="Rakshay Singh Header" />
+<!-- Native Zero-Downtime SVG Header Banner -->
+<img width="100%" src="./header.svg" alt="Rakshay Singh — Data Analyst & GenAI Specialist" />
 
 <!-- Dynamic Typing Subtitle -->
 <a href="https://github.com/Rakshay94">
@@ -140,13 +140,15 @@ flowchart LR
 
 ### `>` GitHub Analytics
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rakshay94&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=818CF8&text_color=E2E8F0" width="49%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rakshay94&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=38BDF8&text_color=E2E8F0&langs_count=6" width="48%" alt="Top Languages" />
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Public_Repos-60-38BDF8?style=for-the-badge&logo=github&logoColor=white" alt="60 Public Repos" />
+  <img src="https://img.shields.io/badge/Total_Contributions-194+-818CF8?style=for-the-badge&logo=git&logoColor=white" alt="194+ Contributions" />
+  <img src="https://img.shields.io/badge/Experience-~19_Months_FT-10B981?style=for-the-badge" alt="Experience" />
+  <img src="https://img.shields.io/badge/Logistics_Cost_Cut-12%25_(15%2B_Routes)-F59E0B?style=for-the-badge" alt="Cost Cut" />
+</p>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Rakshay94&theme=tokyonight&hide_border=true&background=0B1120&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8" width="68%" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=Rakshay94&theme=tokyonight&hide_border=true&background=0B1120&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8" width="70%" alt="GitHub Streak" />
 </div>
 
 <!-- Footer Wave -->
